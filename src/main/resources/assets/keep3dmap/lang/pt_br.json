@@ -1,0 +1,13 @@
+{
+  "key.keep3dmap.open": "Abrir mapa",
+  "key.category.keep3dmap.keys": "Keep3D Map",
+  "screen.keep3dmap.map": "Mapa",
+  "keep3dmap.configuration.title": "Keep3D Map",
+  "keep3dmap.configuration.captureRadius": "Raio de captura (chunks)",
+  "keep3dmap.configuration.captureBudgetMs": "Orçamento de captura (ms por tick)",
+  "keep3dmap.configuration.vramLimitMb": "Limite de VRAM (MB)",
+  "keep3dmap.configuration.meshQuality": "Qualidade da malha",
+  "keep3dmap.configuration.rotateSensitivity": "Sensibilidade de rotação",
+  "keep3dmap.configuration.zoomSensitivity": "Sensibilidade de zoom",
+  "keep3dmap.configuration.flushSeconds": "Intervalo de gravação (s)"
+}
